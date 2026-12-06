@@ -1,0 +1,8 @@
+/target
+Cargo.lock
+.DS_Store
+*.p8
+*.cer
+*.p12
+*.mobileprovision
+*.ipa
